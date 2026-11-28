@@ -6,7 +6,7 @@ Busco evoluir criando projetos práticos e resolvendo problemas reais.
 
 ### 🌐 Conecte-se comigo
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]
-(www.linkedin.com/in/josé-gustavo-de-almeida-alves-6b154925a)
+(https://www.linkedin.com/in/jos%C3%A9-gustavo-de-almeida-alves-6b154925a/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gustavoals)
 
 ### 🚀 Tecnologias
