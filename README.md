@@ -1,5 +1,3 @@
-# Olá! 👋
-
 Estudante de Ciência da Computação, atualmente estudo Python e SQL, aprofundando meus conhecimentos em APIs, estruturas de dados, bancos de dados e boas práticas de desenvolvimento.
 
 Busco evoluir constantemente por meio de projetos práticos e da resolução de problemas reais.
